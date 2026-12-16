@@ -1,0 +1,1 @@
+This compendium contains all the various [[Compounds & Molecules]], [[Formulas]], and [[Units]] brought up in this textbook. They each contain various tidbits of information that are useful to memorize.

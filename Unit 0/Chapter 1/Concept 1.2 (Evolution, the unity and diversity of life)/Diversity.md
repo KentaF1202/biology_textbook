@@ -1,0 +1,3 @@
+- Scientists have identified over 1.8 million species of life
+- The first part of the species name is the genus which indicates which group the species belongs to. The second part indicates the name of the species. Humans are referred to as *homo sapiens* with *homo* being the name of the genus and *sapiens* being the name of the species
+- Estimates of the total range of species run from 10 million to over 100 million which makes understanding the variety of life a hard problem for biologists

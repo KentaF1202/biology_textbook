@@ -1,0 +1,8 @@
+- The theory of natural selection was established by Charles Darwin in his book *"On the Origin of Species by Means of Natural Selection"*
+	- In this book he establishes two points. One is that species are descendants of other species with slight differences. He calls this descent with modification
+	- The other point is that "natural selection" is the cause of this descent with modification
+- Natural selection is when the environment "selects" the success of various traits in different species based on how those traits help the species survive
+	- He pieced this together with three observations. The first is that individuals in a population have varied traits
+	- The second is that a population produces far more offspring than that will survive
+	- The third is that generally a species is adapting to be able to survive in their environment
+- Tree diagrams are often used to show how different species branched off of ancestor species and how they diverged from common ancestry

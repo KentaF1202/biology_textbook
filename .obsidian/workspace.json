@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "119ecf23f7918710",
+    "type": "split",
+    "children": [
+      {
+        "id": "7196bd073eb7094f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8fb273ef1f3a7af8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Energy and Matter.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Energy and Matter"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4e84ab9037c81efa",
+    "type": "split",
+    "children": [
+      {
+        "id": "7272ffc87a39d6ec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "325965176d21e9c7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e9c1ba16985dc8e3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "30f2e6c097f743f1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "be5c15466cec30b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "36ae23fecef26782",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f5bcb50418455303",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Unit 0 (Evolution, the Themes of Biology, and Scientific Inquiry)/Chapter 1 (Evolution, the Themes of Biology, and Scientific Inquiry)/Concept 1.1 (The study of life reveals unifying themes)/Information.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "82aa4c6f24392a12",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Energy and Matter.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "9cf3efe5e872b28c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a15c78526cc7b850",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "dafc72c81a06b120",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Energy and Matter.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "1dd2d7afddd5f916",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "8fb273ef1f3a7af8",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Energy and Matter.md",
+    "Untitled.base",
+    "Unit 0/Chapter 1/Concept 1.2 (Evolution, the unity and diversity of life)/Evolution.md",
+    "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Information.md",
+    "Unit 0/Chapter 1/Concept 1.2 (Evolution, the unity and diversity of life)/3 Domains of Life.md",
+    "Unit 0/Chapter 1/Concept 1.2 (Evolution, the unity and diversity of life)/Diversity.md",
+    "Unit 0/Chapter 1/Chapter 1 (Evolution, the Themes of Biology, and Scientific Inquiry).md",
+    "Unit 1/Chapter 2/Chapter 2 (The Chemical Context of Life).md",
+    "Unit 1/Chapter 4/Chapter 4 (Carbon and the Molecular Diversity of Life).md",
+    "Unit 1/Unit 1 (The Chemistry of Life).md",
+    "Unit 1/Chapter 5/Chapter 5 (The Structure and Function of Large Biological Molecules).md",
+    "Unit 1/Chapter 3/Chapter 3 (Water and Life).md",
+    "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/5 Unifying Themes.md",
+    "Compendium/Compendium Reference.md",
+    "Unit 1/Chapter 5",
+    "Unit 1/Chapter 4",
+    "Unit 1/Chapter 3",
+    "Unit 0/Chapter 1/Concept 1.3 (In studying nature, scientists make observations and for and test hypotheses)/Scientific Method.md",
+    "Unit 0/Chapter 1/Concept 1.2 (Evolution, the unity and diversity of life)/Natural Selection.md",
+    "Unit 0 (Evolution, the Themes of Biology, and Scientific Inquiry)/Chapter 1 (Evolution, the Themes of Biology, and Scientific Inquiry)/Concept 1.2 (The Core Theme꞉ Evolution accounts for the unity and diversity of life)/Unity.md",
+    "Compendium/Compounds & Molecules.md",
+    "Compendium/Formulas.md",
+    "Compendium/Units.md",
+    "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Interactions.md",
+    "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Organization.md",
+    "Units",
+    "Compendium",
+    "Unit 1/Chapter 2",
+    "Unit 1",
+    "Unit 0 (Evolution, the Themes of Biology, and Scientific Inquiry)/Unit 0 (Evolution, the Themes of Biology, and Scientific Inquiry).md",
+    "Unit 0/Chapter 1/Concept 1.4 (Science benefits from a cooperative approach and diverse viewpoints)/Cooperation in Science.md",
+    "Scientific Method",
+    "Unit 0/Chapter 1/Concept 1.4 (Science benefits from a cooperative approach and diverse viewpoints)",
+    "Unit 0 (Evolution, the Themes of Biology, and Scientific Inquiry)/Chapter 1 (Evolution, the Themes of Biology, and Scientific Inquiry)/Concept 1.2 (The Core Theme꞉ Evolution accounts for the unity and diversity of life)/Concept 1.2 (The Core Theme꞉ Evolution accounts for the unity and diversity of life).md",
+    "Unit 0 (Evolution, the Themes of Biology, and Scientific Inquiry)/Chapter 1 (Evolution, the Themes of Biology, and Scientific Inquiry)/Concept 1.1 (The study of life reveals unifying themes)/Evolution.md"
+  ]
+}
