@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "7196bd073eb7094f",
+        "id": "f36247dcd178d965",
         "type": "tabs",
         "children": [
           {
-            "id": "8fb273ef1f3a7af8",
+            "id": "ccb822c36bc526bf",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Energy and Matter.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Energy and Matter"
+              "title": "New tab"
             }
           }
         ]
@@ -199,10 +195,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8fb273ef1f3a7af8",
+  "active": "1dd2d7afddd5f916",
   "lastOpenFiles": [
-    "Untitled.canvas",
+    "Unit 0/Unit 1.md",
     "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Energy and Matter.md",
+    "Untitled.canvas",
     "Untitled.base",
     "Unit 0/Chapter 1/Concept 1.2 (Evolution, the unity and diversity of life)/Evolution.md",
     "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Information.md",
