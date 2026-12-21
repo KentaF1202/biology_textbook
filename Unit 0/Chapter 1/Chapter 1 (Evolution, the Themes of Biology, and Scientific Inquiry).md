@@ -11,9 +11,11 @@
 - **Reproduction:** Organisms can reproduce more of their own species
 
 ## Concepts
-### 1.1 & 1.2 [[5 Unifying Themes]]
+### 1.1 [[5 Unifying Themes]]
 	Introduces the 5 overarching themes of biology.
+## 1.2 [[Evolution]]
+	Overviews the basics of evolution, diversity, and the 3 domains of life
 ### 1.3 [[Scientific Method]]
-	Covers how scientists make observations, form hypothesss, and test hypotheses
+	Covers how scientists make observations, form hypotheses, and test hypotheses
 ### 1.4 [[Cooperation in Science]]
 	Talks about how science benefits from the cooperative efforts of humanity
