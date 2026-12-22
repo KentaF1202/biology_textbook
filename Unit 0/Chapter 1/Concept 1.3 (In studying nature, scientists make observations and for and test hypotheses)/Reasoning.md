@@ -1,0 +1,2 @@
+**Inductive Reasoning:** Deriving generalizations from seeing repeated patterns in careful observations and data analysis
+**Deductive Reasoning:** Using generalized rules, derive the behavior or next state of a system that falls within those rules
