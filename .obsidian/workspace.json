@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "bdbe9bc72a6f6d78",
+        "id": "f066c942bd5202f8",
         "type": "tabs",
         "children": [
           {
-            "id": "04e3cf53b076956b",
+            "id": "d2f189055467001c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Unit 1/Chapter 2/Concept 2.2 (An element's properties depend on the structure of its atoms)/Atoms.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Atoms"
             }
           }
         ]
@@ -195,10 +202,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "325965176d21e9c7",
+  "active": "d2f189055467001c",
   "lastOpenFiles": [
+    "Assets",
+    "Assets/Pasted image 20261222233850.png",
+    "Pasted image 20261222233735.png",
+    "Unit 1/Chapter 2/Concept 2.2 (An element's properties depend on the structure of its atoms)/Atoms.md",
+    "Unit 1/Chapter 2/Concept 2.2 (An element's properties depend on the structure of its atoms)/atom.webp",
+    "Unconfirmed 484524.crdownload",
     "Unit 1/Chapter 2/Chapter 2 (The Chemical Context of Life).md",
+    "Compendium/Compounds & Molecules.md",
     "Unit 1/Chapter 2/Concept 2.1 (Matter consists of chemical elements in pure form and in combinations called compounds)/Elements and Compounds.md",
+    "Unit 0/Chapter 1/Chapter 1 (Evolution, the Themes of Biology, and Scientific Inquiry).md",
+    "Unit 1/Unit 1 (The Chemistry of Life).md",
     "Unit 1/Chapter 2/Concept 2.4 (Chemical reactions make and break chemical bonds)",
     "Unit 1/Chapter 2/Concept 2.3 (The formation and function of molecules depend on chemical bonding between atoms)",
     "Unit 1/Chapter 2/Concept 2.2 (An element's properties depend on the structure of its atoms)",
@@ -209,7 +225,6 @@
     "Unit 0/Chapter 1/Concept 1.3 (In studying nature, scientists make observations and for and test hypotheses)/Forming and Testing Hypotheses.md",
     "Unit 0/Chapter 1/Concept 1.3 (In studying nature, scientists make observations and for and test hypotheses)/Reasoning.md",
     "Unit 0/Chapter 1/Concept 1.3 (In studying nature, scientists make observations and for and test hypotheses)/Scientific Method.md",
-    "Unit 0/Chapter 1/Chapter 1 (Evolution, the Themes of Biology, and Scientific Inquiry).md",
     "Unit 0/Unit 0.md",
     "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/Energy and Matter.md",
     "Untitled.canvas",
@@ -219,7 +234,6 @@
     "Unit 0/Chapter 1/Concept 1.2 (Evolution, the unity and diversity of life)/3 Domains of Life.md",
     "Unit 0/Chapter 1/Concept 1.2 (Evolution, the unity and diversity of life)/Diversity.md",
     "Unit 1/Chapter 4/Chapter 4 (Carbon and the Molecular Diversity of Life).md",
-    "Unit 1/Unit 1 (The Chemistry of Life).md",
     "Unit 1/Chapter 5/Chapter 5 (The Structure and Function of Large Biological Molecules).md",
     "Unit 1/Chapter 3/Chapter 3 (Water and Life).md",
     "Unit 0/Chapter 1/Concept 1.1 (The study of life reveals unifying themes)/5 Unifying Themes.md",
@@ -229,10 +243,6 @@
     "Unit 1/Chapter 3",
     "Unit 0/Chapter 1/Concept 1.2 (Evolution, the unity and diversity of life)/Natural Selection.md",
     "Unit 0 (Evolution, the Themes of Biology, and Scientific Inquiry)/Chapter 1 (Evolution, the Themes of Biology, and Scientific Inquiry)/Concept 1.2 (The Core Theme꞉ Evolution accounts for the unity and diversity of life)/Unity.md",
-    "Compendium/Compounds & Molecules.md",
-    "Compendium/Formulas.md",
-    "Compendium/Units.md",
-    "Units",
-    "Compendium"
+    "Units"
   ]
 }
