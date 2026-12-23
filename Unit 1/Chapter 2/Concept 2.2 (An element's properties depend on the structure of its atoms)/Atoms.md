@@ -1,9 +1,6 @@
 **Atom:** The smallest unit of matter that retains the properties of an element
-- Coming from the word atomic meaning indivisible, this was later discovered to be false as we discovered subatomic particles, but the name stuck
-## Subatomic particles
-There are 3 subatomic particles that make up atoms
-**Neutrons:** Neutrally charged particles that have slightly more mass than a proton and is bundled with protons in the atomic nucleus
-**Protons:** Positively charged particles that have slightly less mass than a neutron and is bundled with neutrons in the atomic nucleus
-**Electrons:** Negatively charged particles that are considerably smaller than protons and neutrons that orbit around the atomic nucleus
+- Atom comes from the word atomic, meaning indivisible (which was later discovered to be false)
 
-![[Pasted image 20261222233850.png|277]]
+Atoms are split up into 3 different types of [[Subatomic particles]]
+Atoms of various elements differ in their [[Atomic Number and Atomic Mass]]
+Atomic forms with various numbers of neutrons are called [[Isotopes]]
